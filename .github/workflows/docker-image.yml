@@ -28,4 +28,4 @@ jobs:
 
       - name: Push Docker IMage
         run: |
-          docker puah moygaga99/docker-graphql:0.0.2 .
+          docker puah moygaga99/docker-graphql:0.0.2
