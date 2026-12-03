@@ -25,7 +25,9 @@ jobs:
       - name: Build Docker IMage
         run: |
           docker build -t moygaga99/docker-graphql:0.0.2 .
+          docker build -t moygaga99/docker-graphql:latest .
 
       - name: Push Docker IMage
         run: |
-          docker puah moygaga99/docker-graphql:0.0.2
+          docker push moygaga99/docker-graphql:0.0.2
+          docker push moygaga99/docker-graphql:latest
